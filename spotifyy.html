@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        function toggleMenu(){
+            document.getElementById("mobileMenu").classList.toggle("hidden");
+        }
+    </script>
+    <script>
+  function showLogin() {
+    document.getElementById("loginPage").classList.remove("hidden");
+    document.getElementById("signupPage").classList.add("hidden");
+  }
+
+  function showSignup() {
+    document.getElementById("signupPage").classList.remove("hidden");
+    document.getElementById("loginPage").classList.add("hidden");
+  }
+
+  function goHome() {
+    document.getElementById("loginPage").classList.add("hidden");
+    document.getElementById("signupPage").classList.add("hidden");
+  }
+</script>
+
+    
+</head>
+<body class="bg-black text-white">
+    <header class="flex items-center justify-between px-6 py-4">
+        <h1 class="text-2xl font-bold text-green-500 tracking-wide">Spotiify</h1>
+        <div class="flex items-center space-x-8"></div>
+ <nav id="mobileMenu" class="hidden md:flex space-x-6 text-sm">
+        <a href="#" class="text-white hover:text-green-500 transition-colors duration-200">Premium</a>
+        <a href="#" class="hover:text-green-500">Support</a>
+        <a href="#" class="hover:text-green-500">Download</a>
+    </nav>
+    <div class="max-w-7xl mx-auto px-6">
+   <a href="#" onclick="showSignup()" class="hover:text-green-500">Sign Up</a>
+
+<a href="#" onclick="showLogin()"
+   class="bg-white text-black px-4 py-1 rounded-full">
+  Log in
+</a>
+    </div>
+    <button class="md:hidden text-2xl" onclick="toggleMenu()"> ☰</button>
+    </header>
+    <section class="px-6 py-12 text-center bg-neutral-800">
+    <h3 class="text-2xl font-semibold mb-4">What do you want to play?</h3>
+    <div class="max-w-md mx-auto relative">
+        <input type="text" placeholder="Search for songs, artists, or albums..." 
+               class="w-full p-3 rounded-full bg-black text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-green-500">
+        <button class="absolute right-1 top-1/2 transform -translate-y-1/2 px-4 py-2 bg-green-500 rounded-full hover:bg-green-600">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" 
+                 stroke-width="2" stroke="currentColor" class="w-5 h-5 text-black">
+                <path stroke-linecap="round" stroke-linejoin="round" 
+                      d="M21 21l-6-6m2-5a7 7 0 1 0-14 0 7 7 0 0 0 14 0z"/>
+            </svg>
+        </button>
+    </div>
+</section>
+
+    <section class="px-6 py-24 text-center">
+        <h2 class="text-4xl md:text-6xl font-extrabold max-w-3xl mx-auto">
+            Listening is everything
+        </h2>
+        <p class="mt-6 text-gray-300 max-w-xl mx-auto">
+            Millions of songs and podcast. No credit Card needed.
+        </p>
+         <a href="https://www.Spotify.com/signup" target="_blank" class="inline-block bg-green-500 text-black font-semibold px-8 py-3 rounded-full hover:bg-green-600 hover:scale105 transition-all duration-300">
+            Get Spotiify Free
+            </a>
+    </section>
+    <section class="bg-neutral-900 px-6 py-20">
+        <div class="max-w-6xl mx-auto grid gap-10 md:grid-cols-3 text-center">
+            <div class="group flex flex-col items-center text-center">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m9 9 10.5-3m0 6.553v3.75a2.25 2.25 0 0 1-1.632 2.163l-1.32.377a1.803 1.803 0 1 1-.99-3.467l2.31-.66a2.25 2.25 0 0 0 1.632-2.163Zm0 0V2.25L9 5.25v10.303m0 0v3.75a2.25 2.25 0 0 1-1.632 2.163l-1.32.377a1.803 1.803 0 0 1-.99-3.467l2.31-.66A2.25 2.25 0 0 0 9 15.553Z" />
+</svg>
+
+                <h3 class="text-xl font-semibold"> Play your Favorites</h3>
+                <p class="mt-3 text-gray-400">
+                    Listen to the songs you love anytime.
+                </p>
+            </div>
+            <div class="group flex flex-col items-center text-center"
+            onclick="alert('PLay your favorite music')">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" />
+</svg>
+
+                <h3 class="text-xl font-semibold">Discover new Music</h3>
+                <p class="mt-3 text-gray-400">
+                    Get recommentation made just for you.
+                </p>
+            </div>
+            <div class="group flex flex-col items-center text-center">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3" />
+</svg>
+
+                
+ <h3 class="text-xl font-semibold">Download and go</h3>
+                <p class="mt-3 text-gray-400">
+                Listen offline wherever you are.</p>
+            </div>
+        </div>
+    </section>
+    <section id="loginPage"
+  class="hidden fixed inset-0 bg-black flex items-center justify-center">
+
+  <div class="bg-neutral-900 p-8 rounded-lg w-80 text-center">
+    <h2 class="text-2xl font-bold mb-4">Login</h2>
+
+    <input type="email" placeholder="Email"
+      class="w-full mb-3 p-2 rounded bg-black border border-gray-600">
+
+    <input type="password" placeholder="Password"
+      class="w-full mb-4 p-2 rounded bg-black border border-gray-600">
+
+    <button class="bg-green-500 w-full py-2 rounded text-black font-semibold">
+      Login
+    </button>
+
+    <p class="mt-4 text-sm cursor-pointer text-gray-400"
+       onclick="goHome()">← Back</p>
+  </div>
+</section>
+<section id="signupPage"
+  class="hidden fixed inset-0 bg-black flex items-center justify-center">
+
+  <div class="bg-neutral-900 p-8 rounded-lg w-80 text-center">
+    <h2 class="text-2xl font-bold mb-4">Sign Up</h2>
+
+    <input type="text" placeholder="Name"
+      class="w-full mb-3 p-2 rounded bg-black border border-gray-600">
+
+    <input type="email" placeholder="Email"
+      class="w-full mb-3 p-2 rounded bg-black border border-gray-600">
+
+    <input type="password" placeholder="Password"
+      class="w-full mb-4 p-2 rounded bg-black border border-gray-600">
+
+    <button class="bg-green-500 w-full py-2 rounded text-black font-semibold">
+      Create Account
+    </button>
+
+    <p class="mt-4 text-sm cursor-pointer text-gray-400"
+       onclick="goHome()">← Back</p>
+  </div>
+</section>
+
+
+    <footer class="px-6 py-10 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between text-sm text-gray-400">
+          <p>© 2025 Spotify Clone</p></div>
+
+       <div class="mt-4 md:mt-0 space-x-6">
+        <a href="#" class="hover:text-white">Privacy</a>
+        <a href="#" class="hover:text-white">Terms</a>
+        <a href="#" class="hover:text-white">Support</a> </div>
+    </footer>
+</body>
+</html>
